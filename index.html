@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Whack-a-Mole</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Whack-a-Mole 🐹</h1>
+
+    <div class="info">
+      <div>⏱ Time: <span id="time">60</span>s</div>
+      <div>🏆 Score: <span id="score">0</span></div>
+    </div>
+
+    <section class="game-area">
+      <div class="game-grid">
+        <!-- 9 holes -->
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+        <div class="hole"><span class="mole">🐹</span></div>
+      </div>
+    </section>
+
+    <button id="startBtn">Start Game</button>
+
+    <div id="gameOver" class="game-over hidden"></div>
+  </main>
+
+  <!-- hammer that follows the cursor -->
+  <div id="hammer" class="hammer">🔨</div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
